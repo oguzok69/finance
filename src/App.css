@@ -1,0 +1,139 @@
+:root {
+    --backgroundd: #ffffff;
+    --body-color: #e6e6e6;
+}
+
+body {
+    background-color: var(--backgroundd);
+}
+
+.container {
+    background-color: var(--body-color);
+    margin: 10px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+form {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+form button {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+form input {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+form select {
+    font-size: 16px;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+button {
+    border: none;
+    padding: 5px 10px;
+    background-color: rgb(13, 110, 253);
+    border-radius: 5px;
+}
+
+li {
+    margin: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0 10px;
+    font-size: 18px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+    text-align: center;
+}
+
+#incomeexpense {
+    display: flex;
+    justify-content: center;
+    gap: 40px
+}
+
+#deleteButton {
+    text-align: center;
+
+}
+
+#deleteButton button {
+    color: #ffffff
+}
+
+#incomeexpense button {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+#acception {
+    max-width: 40vw;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 10px 0;
+    margin-top: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+#acception button {
+    font-size: 14px;
+    margin: 0 10px;
+    color: #ffffff;
+}
+
+#yes {
+    background-color: red;
+    font-weight: 600;
+}
+
+#operationsContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#income,
+#expense {
+    max-width: 40vw;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 10px 0;
+    margin-top: 10px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+#categories_results {
+    text-align: center;
+}
+
+#green{
+    color: rgb(28, 184, 28);
+}
